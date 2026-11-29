@@ -1,0 +1,20 @@
+<!-- Include reusable header partial -->
+<%- include('partials/header') %>
+
+<!-- Splash / Home Hero Section -->
+<div class="p-5 mb-4 rounded-3 text-center card">
+  <div class="container-fluid py-4">
+    <h1 class="display-4 fw-bold text-warning mb-3">Game Library Tracker</h1>
+    <p class="col-md-8 fs-5 mx-auto text-light">
+      Organize and maintain your personal video game collection across all platforms with full CRUD control.
+    </p>
+    <!-- Call-to-action buttons -->
+    <div class="d-flex justify-content-center gap-3 mt-4">
+      <a class="btn btn-primary btn-lg px-4" href="/games">View Catalog</a>
+      <a class="btn btn-outline-secondary btn-lg px-4" href="/games/add">Add New Game</a>
+    </div>
+  </div>
+</div>
+
+<!-- Include reusable footer partial -->
+<%- include('partials/footer') %>

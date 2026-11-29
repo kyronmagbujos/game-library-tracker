@@ -1,0 +1,49 @@
+<!-- Include header partial -->
+<%- include('../partials/header') %>
+
+<div class="row justify-content-center">
+  <div class="col-md-8">
+    <div class="card p-4">
+      <h3 class="mb-4 text-warning"><i class="fa-solid fa-plus me-2"></i>Add New Game</h3>
+      <!-- CREATE Form submitting to POST /games/add -->
+      <form action="/games/add" method="POST">
+        <div class="mb-3">
+          <label class="form-label">Game Title</label>
+          <input type="text" name="title" class="form-control" required>
+        </div>
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Platform</label>
+            <input type="text" name="platform" class="form-control" placeholder="e.g., PC, PS5, Switch" required>
+          </div>
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Genre</label>
+            <input type="text" name="genre" class="form-control" placeholder="e.g., RPG, Action, FPS" required>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Completion Status</label>
+            <select name="completionStatus" class="form-select">
+              <option value="Backlog">Backlog</option>
+              <option value="Playing">Playing</option>
+              <option value="Completed">Completed</option>
+              <option value="Abandoned">Abandoned</option>
+            </select>
+          </div>
+          <div class="col-md-6 mb-3">
+            <label class="form-label">Rating (1 - 5 Stars)</label>
+            <input type="number" name="rating" class="form-control" min="1" max="5" value="3" required>
+          </div>
+        </div>
+        <div class="d-flex justify-content-end gap-2 mt-3">
+          <a href="/games" class="btn btn-secondary">Cancel</a>
+          <button type="submit" class="btn btn-primary">Save Game</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Include footer partial -->
+<%- include('../partials/footer') %>

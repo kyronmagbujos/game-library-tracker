@@ -1,0 +1,77 @@
+/* Custom CSS Variables using "A House of Bees 1" Color Palette */
+:root {
+  --gold: #D6AA58;
+  --slate-blue: #477A91;
+  --off-white: #E1EBF0;
+  --dark-bg: #121212;
+  --card-bg: #1e1e1e;
+}
+
+/* Global body styling and layout setup */
+body {
+  background-color: var(--dark-bg);
+  color: var(--off-white);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Custom styled Navigation Bar */
+.navbar {
+  background-color: #1a1a1a !important;
+  border-bottom: 2px solid var(--gold);
+}
+
+.navbar-brand, .nav-link {
+  color: var(--off-white) !important;
+}
+
+.nav-link:hover {
+  color: var(--gold) !important;
+}
+
+/* Primary buttons customized with gold accent color */
+.btn-primary {
+  background-color: var(--gold);
+  border-color: var(--gold);
+  color: var(--dark-bg);
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #c49845;
+  border-color: #c49845;
+  color: var(--dark-bg);
+}
+
+/* Outline buttons customized with slate blue accent color */
+.btn-outline-secondary {
+  color: var(--slate-blue);
+  border-color: var(--slate-blue);
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--slate-blue);
+  color: var(--off-white);
+}
+
+/* Card components dark theme styling */
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid #333;
+  color: var(--off-white);
+}
+
+/* Table styling for dark theme collection page */
+.table-dark {
+  --bs-table-bg: var(--card-bg);
+  --bs-table-border-color: #333;
+}
+
+/* Footer layout anchoring */
+footer {
+  margin-top: auto;
+  background-color: #1a1a1a;
+  border-top: 1px solid #333;
+}
